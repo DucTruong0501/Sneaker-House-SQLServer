@@ -1,0 +1,12 @@
+/* Unit tests for the actual analytics functions without a browser. */
+const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
+const ctx=vm.createContext({console,Date,Math,Map,Set,JSON,Number,String,Array,Object,esc:s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x])),money:n=>Number(n).toLocaleString('vi-VN')+' ₫',me:{name:'Admin',role:'ADMIN'},table:(h,rows)=>'<table>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</table>'});
+vm.runInContext(fs.readFileSync('frontend/shared/js/mau-html.js','utf8'),ctx);
+const paths=vm.runInContext('TEMPLATE_PATHS',ctx);
+for(const [key,url] of Object.entries(paths)){ctx.templateKey=key;ctx.templateValue=fs.readFileSync('frontend'+url,'utf8');vm.runInContext('templateCache[templateKey]=templateValue',ctx);}
+const html = fs.readFileSync('frontend/index.html', 'utf8');
+for (const match of html.matchAll(/<script src="(\/quan-tri\/[^"]+)"/g)) {
+    vm.runInContext(fs.readFileSync('frontend' + match[1], 'utf8'), ctx);
+}
+let result=vm.runInContext(`(()=>{let make=(status,method,pay,total,day=0)=>({id:total,user_id:1,created:adDate(day)+' 00:00:00',status,payment_method:method,payment_status:pay,total,discount:0,items:[{product_id:1,name:'Test shoe',qty:2}]});let orders=[make('Đã giao','COD','PAID',100),make('Đã giao','DEMO_ONLINE','PAID',200),make('Chờ xác nhận','BANK_QR','UNPAID',300),make('Đã hủy','COD','PAID',400),make('Đã giao','COD','PAID',500,-40)];let ps=[{id:1,name:'Test shoe',brand:'Nike',active:1,variants:[{size:40,stock:2}]}];adData={os:orders,ps,us:[]};let all=adScope(orders,30,0,true),real=adScope(orders,30,0,false),tot=adTotals(all),sales=adSales(all,ps,'brand');return JSON.stringify({total:tot.revenue,orders:tot.orders,units:tot.units,real:adTotals(real).revenue,prev:adTotals(adScope(orders,30,30,true)).revenue,sales:sales[0].value,alerts:adAlertRows(ps).length,dashboard:adDashboard().includes('Trung tâm điều hành'),reports:adDashboard(true).includes('Phân tích kinh doanh'),chart:adLine([]).includes('NaN'),donut:adDonut([],'đơn').includes('NaN')})})()`,ctx);
+assert.deepEqual(JSON.parse(result),{total:300,orders:4,units:4,real:100,prev:500,sales:4,alerts:1,dashboard:true,reports:true,chart:false,donut:false});console.log('PASS date periods, prior period, demo exclusion, revenue rules, sales, inventory alerts, chart render and empty states');

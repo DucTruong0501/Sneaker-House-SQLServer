@@ -1,0 +1,2 @@
+/* Giao diện đăng ký. */
+.auth-page:has(input[name="confirm"]) .form { gap: 12px; }

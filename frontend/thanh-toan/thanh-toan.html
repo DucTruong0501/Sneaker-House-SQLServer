@@ -1,0 +1,25 @@
+<section class="wrap flow-page">
+<div class="flow-steps"><a href="#cart">01 Giỏ hàng</a> → 02 Thanh toán <span>→ 03 Hoàn tất</span></div>
+<h1>Hoàn tất đơn hàng</h1>
+    <div class="flow-grid">
+<div class="flow-panel">
+<form id="orderForm" class="form">
+<h2>01 · Thông tin giao hàng</h2>
+    <div class="flow-fields">
+<label>Họ và tên<input name="recipient" value="{{0}}" required maxlength="200"></label>
+<label>Số điện thoại<input name="phone" type="tel" required maxlength="30" placeholder="09xxxxxxxx"></label>
+    <label>Tỉnh / Thành phố<input name="province" required maxlength="100"></label>
+<label>Phường / Xã<input name="ward" required maxlength="100"></label></div>
+    <label>Số nhà, tên đường<textarea name="address" required maxlength="700"></textarea></label>
+<label>Ghi chú (không bắt buộc)<textarea name="note" maxlength="500"></textarea></label>
+    <h2>02 · Phương thức thanh toán</h2>{{1}}
+    <small>QR là chuyển khoản thật, chỉ xác nhận sau khi Admin đối soát. Không chuyển tiền khi demo.</small>
+    <button type="submit" id="placeOrder" class="dark full" disabled>Xác nhận đặt hàng</button>
+<p id="checkoutError" role="status" class="flow-error"></p></form></div>
+    <aside class="flow-panel">
+<h2>Đơn hàng của bạn</h2>{{2}}
+    <label for="voucherInput">Mã ưu đãi</label>
+<div class="flow-voucher"><input id="voucherInput" placeholder="Nhập mã voucher" maxlength="30"><button class="outline" id="quoteButton">Áp dụng</button></div>
+<p id="quoteStatus" role="status"></p>
+<div id="quoteSummary">Đang tính tổng tiền…</div>
+<p class="muted">Phí demo: 30.000đ, miễn phí từ 1.500.000đ trước giảm giá.</p></aside></div></section>

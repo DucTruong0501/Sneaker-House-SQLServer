@@ -1,0 +1,157 @@
+text,label
+tìm giày nike,SEARCH_PRODUCT
+có giày adidas không,SEARCH_PRODUCT
+giày dưới 2 triệu,SEARCH_PRODUCT
+mẫu sneaker màu trắng,SEARCH_PRODUCT
+cho xem giày puma,SEARCH_PRODUCT
+tìm sản phẩm mới,SEARCH_PRODUCT
+tư vấn giày chạy bộ,RECOMMEND_PRODUCT
+nên mua giày nào,RECOMMEND_PRODUCT
+giày đi học phù hợp,RECOMMEND_PRODUCT
+chọn giày tập gym,RECOMMEND_PRODUCT
+giày đi chơi thoải mái,RECOMMEND_PRODUCT
+gợi ý sneaker,RECOMMEND_PRODUCT
+kiểm tra size 42,CHECK_STOCK
+còn hàng không,CHECK_STOCK
+size 39 còn không,CHECK_STOCK
+có kích cỡ 40 không,CHECK_STOCK
+kiểm tra tồn kho,CHECK_STOCK
+còn giày size 41,CHECK_STOCK
+đơn hàng của tôi đâu,TRACK_ORDER
+kiểm tra giao hàng,TRACK_ORDER
+tra cứu đơn hàng,TRACK_ORDER
+bao giờ nhận hàng,TRACK_ORDER
+đơn của tôi đang ở đâu,TRACK_ORDER
+theo dõi vận chuyển,TRACK_ORDER
+mã giảm giá,FIND_PROMOTION
+có voucher không,FIND_PROMOTION
+khuyến mãi hôm nay,FIND_PROMOTION
+giày đang sale,FIND_PROMOTION
+ưu đãi mua giày,FIND_PROMOTION
+giảm giá bao nhiêu,FIND_PROMOTION
+đổi size thế nào,RETURN_POLICY
+trả hàng được không,RETURN_POLICY
+chính sách đổi trả,RETURN_POLICY
+hoàn tiền thế nào,RETURN_POLICY
+muốn đổi giày,RETURN_POLICY
+đổi sản phẩm lỗi,RETURN_POLICY
+tìm giày nike,SEARCH_PRODUCT
+tìm giày adidas,SEARCH_PRODUCT
+tìm giày puma,SEARCH_PRODUCT
+tìm giày màu đen,SEARCH_PRODUCT
+tìm giày dưới 2 triệu,SEARCH_PRODUCT
+cho xem giày nike,SEARCH_PRODUCT
+cho xem giày adidas,SEARCH_PRODUCT
+cho xem giày puma,SEARCH_PRODUCT
+cho xem giày màu đen,SEARCH_PRODUCT
+cho xem giày dưới 2 triệu,SEARCH_PRODUCT
+tìm mẫu nike,SEARCH_PRODUCT
+tìm mẫu adidas,SEARCH_PRODUCT
+tìm mẫu puma,SEARCH_PRODUCT
+tìm mẫu màu đen,SEARCH_PRODUCT
+tìm mẫu dưới 2 triệu,SEARCH_PRODUCT
+có bán giày nike không,SEARCH_PRODUCT
+có bán giày adidas không,SEARCH_PRODUCT
+có bán giày puma không,SEARCH_PRODUCT
+có bán giày màu đen không,SEARCH_PRODUCT
+có bán giày dưới 2 triệu không,SEARCH_PRODUCT
+tư vấn giày chạy bộ,RECOMMEND_PRODUCT
+tư vấn giày đi học,RECOMMEND_PRODUCT
+tư vấn giày tập gym,RECOMMEND_PRODUCT
+tư vấn giày đi chơi,RECOMMEND_PRODUCT
+tư vấn giày đi làm,RECOMMEND_PRODUCT
+gợi ý giày chạy bộ,RECOMMEND_PRODUCT
+gợi ý giày đi học,RECOMMEND_PRODUCT
+gợi ý giày tập gym,RECOMMEND_PRODUCT
+gợi ý giày đi chơi,RECOMMEND_PRODUCT
+gợi ý giày đi làm,RECOMMEND_PRODUCT
+nên chọn giày nào để chạy bộ,RECOMMEND_PRODUCT
+nên chọn giày nào để đi học,RECOMMEND_PRODUCT
+nên chọn giày nào để tập gym,RECOMMEND_PRODUCT
+nên chọn giày nào để đi chơi,RECOMMEND_PRODUCT
+nên chọn giày nào để đi làm,RECOMMEND_PRODUCT
+giúp chọn giày chạy bộ,RECOMMEND_PRODUCT
+giúp chọn giày đi học,RECOMMEND_PRODUCT
+giúp chọn giày tập gym,RECOMMEND_PRODUCT
+giúp chọn giày đi chơi,RECOMMEND_PRODUCT
+giúp chọn giày đi làm,RECOMMEND_PRODUCT
+kiểm tra tồn kho size 36,CHECK_STOCK
+kiểm tra tồn kho size 38,CHECK_STOCK
+kiểm tra tồn kho size 40,CHECK_STOCK
+kiểm tra tồn kho size 42,CHECK_STOCK
+kiểm tra tồn kho size 44,CHECK_STOCK
+size 36 còn hàng không,CHECK_STOCK
+size 38 còn hàng không,CHECK_STOCK
+size 40 còn hàng không,CHECK_STOCK
+size 42 còn hàng không,CHECK_STOCK
+size 44 còn hàng không,CHECK_STOCK
+còn size 36 không,CHECK_STOCK
+còn size 38 không,CHECK_STOCK
+còn size 40 không,CHECK_STOCK
+còn size 42 không,CHECK_STOCK
+còn size 44 không,CHECK_STOCK
+kiểm tra kích cỡ 36,CHECK_STOCK
+kiểm tra kích cỡ 38,CHECK_STOCK
+kiểm tra kích cỡ 40,CHECK_STOCK
+kiểm tra kích cỡ 42,CHECK_STOCK
+kiểm tra kích cỡ 44,CHECK_STOCK
+theo dõi đơn hàng của tôi,TRACK_ORDER
+theo dõi đơn hàng mới nhất,TRACK_ORDER
+theo dõi đơn hàng vừa đặt,TRACK_ORDER
+theo dõi đơn hàng đang giao,TRACK_ORDER
+theo dõi đơn hàng số 12,TRACK_ORDER
+tra cứu đơn hàng của tôi,TRACK_ORDER
+tra cứu đơn hàng mới nhất,TRACK_ORDER
+tra cứu đơn hàng vừa đặt,TRACK_ORDER
+tra cứu đơn hàng đang giao,TRACK_ORDER
+tra cứu đơn hàng số 12,TRACK_ORDER
+kiểm tra trạng thái đơn hàng của tôi,TRACK_ORDER
+kiểm tra trạng thái đơn hàng mới nhất,TRACK_ORDER
+kiểm tra trạng thái đơn hàng vừa đặt,TRACK_ORDER
+kiểm tra trạng thái đơn hàng đang giao,TRACK_ORDER
+kiểm tra trạng thái đơn hàng số 12,TRACK_ORDER
+đơn hàng của tôi đang ở đâu,TRACK_ORDER
+đơn hàng mới nhất đang ở đâu,TRACK_ORDER
+đơn hàng vừa đặt đang ở đâu,TRACK_ORDER
+đơn hàng đang giao đang ở đâu,TRACK_ORDER
+đơn hàng số 12 đang ở đâu,TRACK_ORDER
+có mã giảm giá hôm nay không,FIND_PROMOTION
+có mã giảm giá cho khách mới không,FIND_PROMOTION
+có mã giảm giá mega sale không,FIND_PROMOTION
+có mã giảm giá cuối tuần không,FIND_PROMOTION
+có mã giảm giá tháng này không,FIND_PROMOTION
+tìm voucher hôm nay,FIND_PROMOTION
+tìm voucher cho khách mới,FIND_PROMOTION
+tìm voucher mega sale,FIND_PROMOTION
+tìm voucher cuối tuần,FIND_PROMOTION
+tìm voucher tháng này,FIND_PROMOTION
+khuyến mãi hôm nay là gì,FIND_PROMOTION
+khuyến mãi cho khách mới là gì,FIND_PROMOTION
+khuyến mãi mega sale là gì,FIND_PROMOTION
+khuyến mãi cuối tuần là gì,FIND_PROMOTION
+khuyến mãi tháng này là gì,FIND_PROMOTION
+ưu đãi giảm giá hôm nay,FIND_PROMOTION
+ưu đãi giảm giá cho khách mới,FIND_PROMOTION
+ưu đãi giảm giá mega sale,FIND_PROMOTION
+ưu đãi giảm giá cuối tuần,FIND_PROMOTION
+ưu đãi giảm giá tháng này,FIND_PROMOTION
+chính sách đổi trả bị lỗi,RETURN_POLICY
+chính sách đổi trả mới mua,RETURN_POLICY
+chính sách đổi trả chật,RETURN_POLICY
+chính sách đổi trả không vừa,RETURN_POLICY
+chính sách đổi trả đặt nhầm,RETURN_POLICY
+đổi trả giày bị lỗi thế nào,RETURN_POLICY
+đổi trả giày mới mua thế nào,RETURN_POLICY
+đổi trả giày chật thế nào,RETURN_POLICY
+đổi trả giày không vừa thế nào,RETURN_POLICY
+đổi trả giày đặt nhầm thế nào,RETURN_POLICY
+muốn hoàn trả sản phẩm bị lỗi,RETURN_POLICY
+muốn hoàn trả sản phẩm mới mua,RETURN_POLICY
+muốn hoàn trả sản phẩm chật,RETURN_POLICY
+muốn hoàn trả sản phẩm không vừa,RETURN_POLICY
+muốn hoàn trả sản phẩm đặt nhầm,RETURN_POLICY
+đổi size giày bị lỗi được không,RETURN_POLICY
+đổi size giày mới mua được không,RETURN_POLICY
+đổi size giày chật được không,RETURN_POLICY
+đổi size giày không vừa được không,RETURN_POLICY
+đổi size giày đặt nhầm được không,RETURN_POLICY

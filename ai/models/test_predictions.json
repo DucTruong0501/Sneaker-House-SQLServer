@@ -1,0 +1,182 @@
+[
+  {
+    "text": "còn size 36 không",
+    "actual": "CHECK_STOCK",
+    "predicted": "CHECK_STOCK"
+  },
+  {
+    "text": "size 38 còn hàng không",
+    "actual": "CHECK_STOCK",
+    "predicted": "CHECK_STOCK"
+  },
+  {
+    "text": "kiểm tra tồn kho size 42",
+    "actual": "CHECK_STOCK",
+    "predicted": "CHECK_STOCK"
+  },
+  {
+    "text": "kiểm tra kích cỡ 44",
+    "actual": "CHECK_STOCK",
+    "predicted": "CHECK_STOCK"
+  },
+  {
+    "text": "còn size 42 không",
+    "actual": "CHECK_STOCK",
+    "predicted": "CHECK_STOCK"
+  },
+  {
+    "text": "kiểm tra tồn kho size 36",
+    "actual": "CHECK_STOCK",
+    "predicted": "CHECK_STOCK"
+  },
+  {
+    "text": "khuyến mãi hôm nay",
+    "actual": "FIND_PROMOTION",
+    "predicted": "FIND_PROMOTION"
+  },
+  {
+    "text": "ưu đãi giảm giá hôm nay",
+    "actual": "FIND_PROMOTION",
+    "predicted": "FIND_PROMOTION"
+  },
+  {
+    "text": "tìm voucher cho khách mới",
+    "actual": "FIND_PROMOTION",
+    "predicted": "FIND_PROMOTION"
+  },
+  {
+    "text": "có mã giảm giá cho khách mới không",
+    "actual": "FIND_PROMOTION",
+    "predicted": "FIND_PROMOTION"
+  },
+  {
+    "text": "khuyến mãi cuối tuần là gì",
+    "actual": "FIND_PROMOTION",
+    "predicted": "FIND_PROMOTION"
+  },
+  {
+    "text": "tìm voucher tháng này",
+    "actual": "FIND_PROMOTION",
+    "predicted": "FIND_PROMOTION"
+  },
+  {
+    "text": "giúp chọn giày tập gym",
+    "actual": "RECOMMEND_PRODUCT",
+    "predicted": "RECOMMEND_PRODUCT"
+  },
+  {
+    "text": "tư vấn giày chạy bộ",
+    "actual": "RECOMMEND_PRODUCT",
+    "predicted": "RECOMMEND_PRODUCT"
+  },
+  {
+    "text": "tư vấn giày đi chơi",
+    "actual": "RECOMMEND_PRODUCT",
+    "predicted": "RECOMMEND_PRODUCT"
+  },
+  {
+    "text": "giúp chọn giày đi chơi",
+    "actual": "RECOMMEND_PRODUCT",
+    "predicted": "RECOMMEND_PRODUCT"
+  },
+  {
+    "text": "gợi ý giày chạy bộ",
+    "actual": "RECOMMEND_PRODUCT",
+    "predicted": "RECOMMEND_PRODUCT"
+  },
+  {
+    "text": "giúp chọn giày đi làm",
+    "actual": "RECOMMEND_PRODUCT",
+    "predicted": "RECOMMEND_PRODUCT"
+  },
+  {
+    "text": "đổi trả giày mới mua thế nào",
+    "actual": "RETURN_POLICY",
+    "predicted": "RETURN_POLICY"
+  },
+  {
+    "text": "đổi trả giày bị lỗi thế nào",
+    "actual": "RETURN_POLICY",
+    "predicted": "RETURN_POLICY"
+  },
+  {
+    "text": "đổi trả giày chật thế nào",
+    "actual": "RETURN_POLICY",
+    "predicted": "RETURN_POLICY"
+  },
+  {
+    "text": "chính sách đổi trả không vừa",
+    "actual": "RETURN_POLICY",
+    "predicted": "RETURN_POLICY"
+  },
+  {
+    "text": "đổi size giày chật được không",
+    "actual": "RETURN_POLICY",
+    "predicted": "RETURN_POLICY"
+  },
+  {
+    "text": "đổi trả giày không vừa thế nào",
+    "actual": "RETURN_POLICY",
+    "predicted": "RETURN_POLICY"
+  },
+  {
+    "text": "tìm giày dưới 2 triệu",
+    "actual": "SEARCH_PRODUCT",
+    "predicted": "SEARCH_PRODUCT"
+  },
+  {
+    "text": "tìm giày puma",
+    "actual": "SEARCH_PRODUCT",
+    "predicted": "SEARCH_PRODUCT"
+  },
+  {
+    "text": "tìm giày nike",
+    "actual": "SEARCH_PRODUCT",
+    "predicted": "SEARCH_PRODUCT"
+  },
+  {
+    "text": "cho xem giày dưới 2 triệu",
+    "actual": "SEARCH_PRODUCT",
+    "predicted": "SEARCH_PRODUCT"
+  },
+  {
+    "text": "tìm sản phẩm mới",
+    "actual": "SEARCH_PRODUCT",
+    "predicted": "RETURN_POLICY"
+  },
+  {
+    "text": "có giày adidas không",
+    "actual": "SEARCH_PRODUCT",
+    "predicted": "SEARCH_PRODUCT"
+  },
+  {
+    "text": "đơn hàng số 12 đang ở đâu",
+    "actual": "TRACK_ORDER",
+    "predicted": "TRACK_ORDER"
+  },
+  {
+    "text": "theo dõi đơn hàng mới nhất",
+    "actual": "TRACK_ORDER",
+    "predicted": "TRACK_ORDER"
+  },
+  {
+    "text": "theo dõi đơn hàng đang giao",
+    "actual": "TRACK_ORDER",
+    "predicted": "TRACK_ORDER"
+  },
+  {
+    "text": "tra cứu đơn hàng của tôi",
+    "actual": "TRACK_ORDER",
+    "predicted": "TRACK_ORDER"
+  },
+  {
+    "text": "kiểm tra trạng thái đơn hàng vừa đặt",
+    "actual": "TRACK_ORDER",
+    "predicted": "TRACK_ORDER"
+  },
+  {
+    "text": "đơn hàng mới nhất đang ở đâu",
+    "actual": "TRACK_ORDER",
+    "predicted": "TRACK_ORDER"
+  }
+]

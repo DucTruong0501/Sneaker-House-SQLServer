@@ -1,0 +1,2 @@
+/* Giao diện đăng nhập. */
+.auth-page:has(input[autocomplete="current-password"]) .auth-card { align-self: center; }

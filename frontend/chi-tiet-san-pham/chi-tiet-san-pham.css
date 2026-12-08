@@ -1,0 +1,34 @@
+.flow-gallery .photo {
+    min-height: 240px;
+}
+.flow-thumbs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 12px 0;
+}
+.flow-thumbs a,.flow-thumbs button {
+    display: block;
+    width: 90px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 4px;
+    text-align: center;
+}
+.flow-thumbs img,.flow-thumbs svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.flow-thumbs small {
+    font-size: 11px;
+}
+.flow-thumbs .chosen {
+    border: 2px solid #be183b;
+}
+#main[data-module="chi-tiet-san-pham"] .flow-gallery {
+    min-width: 0;
+}
+#main[data-module="chi-tiet-san-pham"] .sizes button:disabled {
+    opacity: .38;
+}

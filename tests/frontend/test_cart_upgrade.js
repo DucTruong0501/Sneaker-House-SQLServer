@@ -1,0 +1,14 @@
+const fs=require('node:fs');
+const vm=require('node:vm');
+const assert=require('node:assert/strict');
+const ctx=vm.createContext({cart:[{id:1,size:42,qty:1}],find:()=>({price:900000,variants:[{size:42,stock:2}]}),toast:()=>{},saveCart:()=>{},render:()=>{}});
+vm.runInContext(fs.readFileSync('frontend/gio-hang/gio-hang.js','utf8'),ctx);
+vm.runInContext('changeQty(0,99)',ctx);
+assert.equal(ctx.cart[0].qty,2);
+assert.equal(vm.runInContext('cartTotal()',ctx),1800000);
+assert.equal(vm.runInContext('cartValid()',ctx),true);
+vm.runInContext('changeQty(0,-1)',ctx);
+assert.equal(ctx.cart[0].qty,1);
+ctx.find=()=>({price:900000,variants:[{size:42,stock:0}]});
+assert.equal(vm.runInContext('cartValid()',ctx),false);
+console.log('PASS cart stock cap, totals, zero stock');

@@ -1,0 +1,4 @@
+/* Thiết kế gốc ở shared/css/style.css; không đổi banner và bố cục. */
+@media (prefers-reduced-motion: reduce) {
+    body.home-mode .hero-art { animation: none; }
+}

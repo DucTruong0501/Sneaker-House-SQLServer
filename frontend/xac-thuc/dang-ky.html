@@ -1,0 +1,13 @@
+<section class="auth-page">
+<div class="auth-art"><span class="eyebrow">SNEAKER HOUSE / CHRISTMAS 2026</span>
+<h1>Own your<br>step.</h1>
+<p>Khởi đầu hành trình mua sắm của bạn.</p></div>
+<div class="auth-card"><a class="muted" href="#home">← Trang chủ</a>
+<h1>Tạo tài khoản</h1>
+<p class="muted">Đăng ký để đặt hàng và lưu sản phẩm yêu thích.</p>
+<form id="authForm" class="form"><label>Họ và tên<input name="name" autocomplete="name" maxlength="200" required></label><label>Địa chỉ email<input name="email" type="email" autocomplete="email" required></label>
+<label>Mật khẩu<div class="password-wrap"><input id="authPassword" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required><button type="button" onclick="const p=$('#authPassword');p.type=p.type==='password'?'text':'password';this.textContent=p.type==='password'?'Hiện':'Ẩn'">Hiện</button></div></label><label>Nhập lại mật khẩu<input name="confirm" type="password" minlength="8" maxlength="128" autocomplete="new-password" required></label>
+<button type="submit" class="dark full">Đăng ký →</button><p id="authStatus" class="auth-status" role="status"></p></form>
+<div class="auth-or">HOẶC</div>
+<div id="googleButton"></div>
+<p>Đã có tài khoản? <a class="red" href="#login">Đăng nhập</a></p></div></section>

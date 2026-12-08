@@ -1,0 +1,14 @@
+<h1>Huấn luyện AI</h1>
+<div class="panel">
+<h3>PhoBERT fine-tuning</h3><button class="dark" onclick="phobertStart()">Huấn luyện PhoBERT</button> <button class="outline" onclick="phobertStatus()">Cập nhật trạng thái</button><pre id="phobertLog" style="white-space:pre-wrap"></pre></div>
+<p>Mô hình phân loại ý định tiếng Việt • {{0}}</p>
+<div class="statgrid">
+<div class="stat">Mẫu dữ liệu<strong>{{1}}</strong></div>
+<div class="stat">Accuracy kiểm thử<strong>{{2}}%</strong></div>
+<div class="stat">Macro F1<strong>{{3}}%</strong></div></div>
+<p class="muted">Tập train: {{4}} • Tập test: {{5}} • {{6}} • Bộ dữ liệu nhỏ, chỉ minh họa.</p>{{7}}<div class="panel">
+<h3>Dataset CSV</h3><textarea id="dataset">{{8}}</textarea>
+<p><button class="outline" onclick="saveDataset()">Lưu dữ liệu</button> <button class="dark" onclick="trainModel()">Huấn luyện lại</button></p></div>
+<div class="panel">
+<h3>Kiểm thử mô hình</h3>
+<form id="testAI"><input name="q" required placeholder="Tìm giày Nike"><button class="dark">Kiểm thử</button></form><pre id="airesult" style="white-space:pre-wrap"></pre></div>

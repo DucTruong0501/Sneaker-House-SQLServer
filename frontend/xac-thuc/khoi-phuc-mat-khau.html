@@ -1,0 +1,14 @@
+<section class="auth-page recovery-page">
+<div class="auth-art"><span class="eyebrow">SNEAKER HOUSE / CHRISTMAS 2026</span>
+<h1>Own your<br>step.</h1>
+<p>Bảo mật tài khoản mua sắm của bạn.</p></div>
+<div class="auth-card"><a class="muted" href="#login">← Quay lại đăng nhập</a>
+<div class="auth-icon" aria-hidden="true">✉</div>
+<h1>Khôi phục mật khẩu</h1>
+<p class="muted">Nếu email đã đăng ký, mã 6 chữ số sẽ được gửi tới hộp thư. Mã có hiệu lực 10 phút.</p>
+<p class="recovery-email">{{0}}</p>
+<form id="otpForm" class="form">
+<label>Mã OTP<input class="otp-code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required placeholder="000000"></label>
+<label>Mật khẩu mới<input type="password" name="password" minlength="8" maxlength="128" autocomplete="new-password" required></label>
+<label>Xác nhận mật khẩu<input type="password" name="confirm" minlength="8" maxlength="128" autocomplete="new-password" required></label><button class="dark full" type="submit">Đặt lại mật khẩu</button>
+<p id="otpStatus" class="auth-status" role="status"></p></form><button id="resendOtp" class="outline">Gửi lại mã</button> <a href="#forgot">Đổi email</a></div></section>

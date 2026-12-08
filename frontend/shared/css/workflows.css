@@ -1,0 +1,244 @@
+/* Scoped additions only. Homepage, hero, snow, header and original CSS are unchanged. */
+.flow-page,.flow-admin-order {
+    color: #192131;
+}
+.flow-page h1,.flow-admin-order h1 {
+    font-size: clamp(24px,3vw,36px);
+    letter-spacing: -.03em;
+    margin: 20px 0;
+}
+.flow-steps {
+    padding: 12px 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #a51e39;
+}
+.flow-steps span {
+    color: #6b7280;
+}
+.flow-grid {
+    display: grid;
+    grid-template-columns: minmax(0,1.65fr) minmax(0,1fr);
+    gap: 22px;
+    align-items: start;
+}
+.flow-panel {
+    background: #fff;
+    border: 1px solid #e2e5ea;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 4px 16px #14213a08;
+    min-width: 0;
+}
+.flow-panel h2 {
+    font-size: 19px;
+    margin: 0 0 18px;
+}
+.flow-line {
+    display: grid;
+    grid-template-columns: 100px minmax(0,1fr) auto auto;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 0;
+    border-bottom: 1px solid #eee;
+}
+.flow-line:last-child {
+    border: 0;
+}
+.flow-line h3 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+.flow-photo {
+    display: block;
+    width: 100%;
+    max-width: 100px;
+    background: #f3f3f3;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.flow-photo img,.flow-photo svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+.flow-qty {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+.flow-qty input {
+    width: 54px;
+    text-align: center;
+}
+.flow-qty button {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+.flow-qty button:disabled,.flow-panel button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+.flow-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+.flow-total {
+    color: #b51637;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.flow-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+.flow-pay {
+    display: flex!important;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #dce0e5;
+    border-radius: 8px;
+    padding: 13px;
+}
+.flow-pay input {
+    width: auto!important;
+}
+.flow-mini {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+.flow-mini .flow-photo {
+    width: 65px;
+    flex-shrink: 0;
+}
+.flow-mini span {
+    flex: 1;
+}
+.flow-mini small {
+    display: block;
+    color: #687080;
+    margin-top: 4px;
+}
+.flow-voucher {
+    display: flex;
+    gap: 6px;
+}
+.flow-voucher input {
+    min-width: 0;
+    flex: 1;
+}
+.flow-error {
+    color: #b51637;
+}
+.flow-success {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+}
+.flow-check {
+    display: inline-grid;
+    place-items: center;
+    background: #def5e7;
+    color: #13763f;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 32px;
+}
+.flow-admin-order .flow-panel {
+    padding: 18px;
+}
+.matrix-wrap {
+    overflow: auto;
+}
+.confusion td,.confusion th {
+    text-align: center;
+    padding: 12px;
+    border: 2px solid #fff;
+}
+.receive-line {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr auto;
+    gap: 6px;
+    margin: 6px 0;
+}
+.receive-line input,.receive-line select {
+    min-width: 0;
+    width: 100%;
+}
+.banner-thumb {
+    max-width: 120px;
+    max-height: 70px;
+    object-fit: contain;
+}
+.margin-bar-row {
+    display: grid;
+    grid-template-columns: 100px 1fr 130px;
+    gap: 10px;
+    align-items: center;
+    padding: 6px;
+}
+.margin-bar-row div {
+    background: #eee;
+}
+.margin-bar-row i {
+    display: block;
+    height: 16px;
+    border-radius: 4px;
+}
+@media(max-width:800px) {
+    .flow-grid,.flow-fields {
+        grid-template-columns: 1fr;
+    }
+    .flow-line {
+        grid-template-columns: 70px 1fr;
+    }
+    .receive-line {
+        grid-template-columns: 1fr 1fr;
+    }
+    .margin-bar-row {
+        grid-template-columns: 80px 1fr;
+    }
+}
+@media print {
+    body.admin-mode .ad-nav,body.admin-mode .ad-top,body.admin-mode button {
+        display: none!important;
+    }
+    .flow-admin-order {
+        background: white;
+    }
+    .ad-shell {
+        display: block!important;
+    }
+}
+.ad-nav {
+    overflow-y: auto;
+}
+.ad-nav button {
+    flex-shrink: 0;
+}
+@media(max-width:700px) {
+    .auth-page {
+        grid-template-columns: 1fr;
+        margin: 15px;
+    }
+    .auth-art {
+        padding: 24px;
+    }
+    .auth-card {
+        padding: 24px;
+    }
+}
+@media(max-width:650px) {
+    .flow-sale-banner {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,2 @@
+# Microsoft SQL Server
+Run `create_database.sql` in SSMS. Configure `.env` for the same server instance. The app runs `schema.sql` on startup and seeds 100 products if the catalog is empty. `inspect.sql` shows persisted data. All text columns use NVARCHAR; dates are UTC. SQL Server 2019+ recommended. No SQLite fallback. Use a fresh `SneakerHouseDemo` database for this edition; do not point it at an existing incompatible schema.

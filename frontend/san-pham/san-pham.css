@@ -1,0 +1,36 @@
+.flow-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+.flow-sale-banner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    background: #201c24;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+.flow-sale-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.flow-sale-banner div {
+    padding: 24px;
+}
+.flow-sale-banner h2 {
+    color: white;
+}
+#main[data-module="san-pham"] .filters {
+    gap: 10px;
+}
+#main[data-module="san-pham"] .filters select {
+    border-radius: 8px;
+}

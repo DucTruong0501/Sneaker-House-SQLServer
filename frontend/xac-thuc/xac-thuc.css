@@ -1,0 +1,92 @@
+.auth-page {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1050px;
+    margin: 40px auto;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    overflow: hidden;
+    background: white;
+}
+.auth-art {
+    background: radial-gradient(ellipse at 75% 35%,#b71939,#172d27);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+}
+.auth-art h1 {
+    font-size: clamp(42px,6vw,82px);
+    line-height: .92;
+    color: white;
+    margin: 18px 0;
+    font-style: italic;
+}
+.auth-card {
+    padding: 40px;
+}
+.auth-card h1 {
+    font-size: 28px;
+    margin: 18px 0;
+}
+.password-wrap {
+    display: flex;
+    gap: 6px;
+}
+.password-wrap input {
+    flex: 1;
+    min-width: 0;
+}
+.password-wrap button {
+    white-space: nowrap;
+}
+.auth-or {
+    text-align: center;
+    color: #777;
+    margin: 18px 0;
+}
+.auth-card .form input {
+    border: 1px solid #d9dce3;
+    border-radius: 9px;
+    padding: 12px;
+}
+.auth-card .form input:focus {
+    outline: 2px solid #b51637;
+    outline-offset: 1px;
+}
+.auth-card .dark {
+    border-radius: 9px;
+}
+.auth-card .auth-status {
+    color: #a51e39;
+    min-height: 1em;
+    font-size: 13px;
+}
+.auth-card .otp-code {
+    font-size: 24px;
+    letter-spacing: .4em;
+    text-align: center;
+}
+.auth-icon {
+    color: #a51e39;
+    background: #fff0f3;
+    padding: 12px;
+    border-radius: 12px;
+    width: fit-content;
+    margin-top: 18px;
+    font-size: 24px;
+}
+.recovery-email {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+.auth-card button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+#googleButton {
+    min-height: 42px;
+    color: #64748b;
+    font-size: 13px;
+}

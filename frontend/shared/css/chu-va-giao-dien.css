@@ -1,0 +1,8 @@
+/* Font mới chỉ dùng ngoài trang chủ; không đổi bố cục Noel đã duyệt. */
+body:not(.home-mode), body:not(.home-mode) .ad-shell {font-family: 'Segoe UI', 'Arial', sans-serif; line-height: 1.5;}
+body:not(.home-mode) button, body:not(.home-mode) input, body:not(.home-mode) select, body:not(.home-mode) textarea {font-family: inherit;}
+body:not(.home-mode) .flow-panel, body:not(.home-mode) .auth-card {box-shadow: 0 8px 28px #1a24320b;}
+body:not(.home-mode) button {transition: background-color .16s, box-shadow .16s;}
+body:not(.home-mode) .dark:hover:not(:disabled) {box-shadow:0 4px 14px #17212b25;}
+body:not(.home-mode) .auth-card h1 {letter-spacing:-.025em; font-weight:700;}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}

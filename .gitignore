@@ -1,0 +1,41 @@
+
+# Environment and security
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Database
+database/shop.db*
+*.bak
+*.mdf
+*.ldf
+
+# User uploads
+frontend/uploads/*
+!frontend/uploads/.gitkeep
+
+# AI models and checkpoints
+ai/models/phobert-model/
+ai/models/checkpoints/
+ai/logs/*.log
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
